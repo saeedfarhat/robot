@@ -1,17 +1,26 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-
 <head>
-    <meta charset="UTF-8">
-    <title>3D Robot Simulation</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+  <title>3D Robot Simulation</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <h1>محاكاة روبوت ثلاثي الأبعاد</h1>
-    <canvas id="glcanvas" width="800" height="560"></canvas>
-    <p>الأسهم: تدوير | + / - : تكبير وتصغير | Space: إيقاف / تشغيل الحركة</p>
-    <script src="script.js"></script>
-</body>
+  <h1>محاكاة روبوت ثلاثي الأبعاد</h1>
+  <canvas id="glcanvas" width="800" height="560"></canvas>
 
+  <div class="controls" dir="ltr">
+    <button data-action="up">▲</button>
+    <button data-action="left">◀</button>
+    <button data-action="down">▼</button>
+    <button data-action="right">▶</button>
+    <button data-action="zoomIn">+</button>
+    <button data-action="zoomOut">−</button>
+    <button data-action="toggle" id="toggleBtn">⏸</button>
+  </div>
+
+  <p>اسحب على الروبوت لتدويره، أو استخدم الأزرار</p>
+  <script src="script.js"></script>
+</body>
 </html>
